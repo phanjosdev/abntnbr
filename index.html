@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo ABNT NBR 17225</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<!-- painel acessibilidade -->
+<div id="painel-acessibilidade" class="painel-acessibilidade" aria-hidden="true">
+    <h3>Acessibilidade</h3>
+    <button id="aumentar-fonte">A+ Aumentar texto</button>
+    <button id="diminuir-fonte">A- Diminuir texto</button>
+    <button id="alto-contraste">Alto contraste</button>
+    <button id="ler-pagina">🔊 Ler página</button>
+    <button id="parar-leitura">⏹ Parar leitura</button>
+</div>
+
+<!-- legenda flutuante -->
+<div id="legenda-voz" class="legenda-voz"></div>
+</div>
+
+<div id="feedback" aria-live="polite" class="sr-only"></div>
+
+<body>
+    <a href="#main-content" class="skip-link">Pular para conteúdo principal</a>
+
+    <header tabindex="0" class="header-principal">
+        <nav class="navbar" role="navigation" aria-label="Navegação principal">
+            <div class="nav-container">
+                <a href="#inicio" class="logo">
+                    <i class="fas fa-file-alt"></i> NBR 17225
+                </a>
+                <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#inicio"> Início</a></li>
+                    <li><a href="#secao1"> Principais Pontos</a></li>
+                    <li><a href="#secao2"> Aplicação Prática</a></li>
+                    <li><a href="#secao3"> Importância</a></li>
+                    <button id="acessibilidade-btn" aria-label="Abrir menu de acessibilidade">♿</button>
+                    <button id="theme-toggle" aria-label="Alternar tema">
+                        🌙
+                    </button>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main tabindex="0" id="main-content">
+        <!-- SEÇÃO 1: PÁGINA INICIAL -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1>Guia Prático<br><span class="destaque">ABNT NBR 17225</span></h1>
+                <p class="hero-text">Norma brasileira para documentos técnicos<br>clarity, acessibilidade e
+                    inclusão</p>
+                <div class="hero-cards">
+                    <div class="card-mini">
+                        <i class="fas fa-ruler"></i>
+                        <span>Margens 20mm</span>
+                    </div>
+                    <div class="card-mini">
+                        <i class="fas fa-font"></i>
+                        <span>Hierarquia H1-H4</span>
+                    </div>
+                    <div class="card-mini">
+                        <i class="fas fa-hashtag"></i>
+                        <span>Páginas numeradas</span>
+                    </div>
+                </div>
+                <a href="#secao1" class="btn-hero">Começar Guia <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: PRINCIPAIS PONTOS -->
+        <section tabindex="0" id="secao1" class="section-principal">
+            <div class="container">
+                <header class="section-header">
+                    <h2>📖 Principais Pontos da Norma</h2>
+                    <p>Os 8 elementos essenciais simplificados</p>
+                </header>
+
+                <div class="grid-3-colunas">
+                    <article class="card-detalhe">
+                        <div class="card-icone">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>1. Hierarquia Visual</h3>
+                        <ul>
+                            <li>H1: 14-16pt negrito</li>
+                            <li>H2: 12-14pt negrito</li>
+                            <li>H3: 11-12pt itálico</li>
+                        </ul>
+                        <div class="exemplo-codigo">
+                            <code>1. INTRODUÇÃO<br>
+                            1.1 OBJETIVO<br>
+                            1.1.1 Escopo</code>
+                        </div>
+                    </article>
+
+                    <article class="card-detalhe">
+                        <div class="card-icone cor2">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h3>2. Margens & Layout</h3>
+                        <div class="demo-margem">
+                            <div class="margem-top">20-25mm ↑</div>
+                            <div class="margem-body">
+                                <span>← 20mm</span>
+                                <span class="conteudo-demo">Texto do documento<br>alinhado justificado</span>
+                                <span>20mm →</span>
+                            </div>
+                            <div class="margem-bottom">20-25mm ↓</div>
+                        </div>
+                    </article>
+
+                    <article class="card-detalhe">
+                        <div class="card-icone cor3">
+                            <i class="fas fa-hashtag"></i>
+                        </div>
+                        <h3>3. Numeração</h3>
+                        <p>Centralizada no rodapé<br>Fonte 10pt</p>
+                        <div class="demo-pagina">
+                            <div class="numero-pagina">Página 5 de 42</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: APLICAÇÃO PRÁTICA -->
+        <section tabindex="0" id="secao2" class="section-aplicacao">
+            <div class="container">
+                <header class="section-header">
+                    <h2>🛠 Aplicação Prática</h2>
+                    <p>Antes x Depois + Checklist</p>
+                </header>
+
+                <div class="comparacao">
+                    <div class="antes">
+                        <h4> ANTES (Errado)</h4>
+                        <div class="exemplo-ruim">
+                            Introdução Objetivo escopo metodologia<br>
+                            texto sem hierarquia margens erradas
+                        </div>
+                    </div>
+                    <div class="depois">
+                        <h4> DEPOIS (NBR 17225)</h4>
+                        <div class="exemplo-bom">
+                            <strong>1. INTRODUÇÃO</strong><br>
+                            <strong>1.1 OBJETIVO</strong><br>
+                            1.1.1 Escopo do trabalho<br>
+                            Texto alinhado corretamente
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checklist-container">
+                    <h3>Padrão Checklist</h3>
+                    <ul class="checklist" role="checkbox" aria-label="Checklist NBR 17225">
+                        <li><input type="checkbox" id="chk1"><label for="chk1">Hierarquia H1-H4</label></li>
+                        <li><input type="checkbox" id="chk2"><label for="chk2">Margens 20-25mm</label></li>
+                        <li><input type="checkbox" id="chk3"><label for="chk3">Numeração centralizada</label></li>
+                        <li><input type="checkbox" id="chk4"><label for="chk4">Fonte legível 11-12pt</label></li>
+                        <li><input type="checkbox" id="chk5"><label for="chk5">Espaçamento 1.5 linhas</label></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <div class="depois">
+            <h4> Correto (NBR)</h4>
+            <div class="exemplo-bom">
+                Sistema salva os dados e preenche automaticamente<br>
+                ou oferece opção de seleção
+            </div>
+        </div>
+        </div>
+
+
+        <div tabindex="0" class="checklist-container">
+            <h3>Simulação</h3>
+
+            <input style="height: 50px; border: none; border-radius: 10px; background-color: rgb(216, 216, 216);"
+                type="text" id="nome" placeholder="Digite seu nome">
+            <br><br>
+            <button id="salvar-dados" class="btn-hero">Salvar dados</button>
+            <button id="preencher-dados" class="btn-hero">Preencher automaticamente</button>
+        </div>
+        </div>
+        </section>
+
+        <!-- SEÇÃO 4: IMPORTÂNCIA -->
+        <section id="secao3" class="section-importancia">
+            <div class="container">
+                <header class="section-header">
+                    <h2> Por que Importa?</h2>
+                    <p>Impacto social e inclusivo</p>
+                </header>
+
+                <div class="impacto-grid">
+                    <div class="impacto-item">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>Carreira</h4>
+                        <p>Abre oportunidades para<br>acessibilidade na tecnologia</p>
+                    </div>
+                    <div class="impacto-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Educação</h4>
+                        <p>Uso educacional inclusivo<br>e de fácil entendimento</p>
+                    </div>
+                    <div class="impacto-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Comunicação</h4>
+                        <p>Informação clara =<br>usuários satisfeitos</p>
+                    </div>
+                </div>
+
+                <blockquote class="cita-final">
+                    Muito obrigado<br>
+                    <strong>pela atenção!</strong>
+                    <cite>- Anely, Julio, Pedro 2026</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><i class="fas fa-heart"></i> Feito com NBR 17225 | 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
