@@ -181,7 +181,7 @@ function removerEmojis(texto) {
     return texto.replace(/([\u2700-\u27BF]|[\uE000-\uF8FF]|[\uD83C-\uDBFF\uDC00-\uDFFF]|\uFE0F)/g, '');
 }
 
-// leitor da legenda
+// leitor da legenda(terminar fazer)
 document.getElementById('ler-pagina').onclick = () => {
     let texto = document.body.innerText;
 
@@ -210,7 +210,7 @@ document.getElementById('ler-pagina').onclick = () => {
     };
 
     fala.onend = () => {
-        legenda.textContent = '🛑 Leitura finalizada';
+        legenda.textContent = ' Leitura finalizada';
     };
 
     speechSynthesis.speak(fala);
@@ -219,5 +219,5 @@ document.getElementById('ler-pagina').onclick = () => {
 // parar leitura
 document.getElementById('parar-leitura').onclick = () => {
     speechSynthesis.cancel();
-    document.getElementById('legenda-voz').textContent = '🛑 Leitura interrompida';
+    document.getElementById('legenda-voz').textContent = ' Leitura interrompida';
 };
